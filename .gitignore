@@ -1,0 +1,7 @@
+# Sach giao khoa PDF: co ban quyen, khong dua len GitHub
+sach-goc/*.pdf
+
+# Cau hinh may ca nhan
+.claude/settings.local.json
+
+__pycache__/

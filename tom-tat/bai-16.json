@@ -1,0 +1,76 @@
+{
+  "tieu_de": "Bài 16. PHÉP NHÂN SỐ NGUYÊN",
+  "phu_de": "Toán 6 – Kết nối tri thức với cuộc sống · Chương III. Số nguyên · SGK trang 70–72",
+  "trung_tam": "PHÉP NHÂN",
+  "nhanh": [
+    {
+      "ten": "Nhân hai số khác dấu",
+      "y": [
+        "Nhân **phần số tự nhiên** của hai số rồi đặt dấu **“−”** trước kết quả.",
+        "m · (−n) = (−n) · m = −(m · n)   (m, n ∈ ℕ*)",
+        "Tích hai số khác dấu luôn là **số âm**."
+      ],
+      "vi_du": [
+        "(−11) · 3 = (−11) + (−11) + (−11) = −33",
+        "25 · (−4) = −(25 · 4) = −100"
+      ],
+      "luu_y": [
+        "Ghi chi tiêu 3 lần −15 000 đồng: 3 · (−15 000) = −45 000, nghĩa là **đã chi 45 000 đồng**."
+      ]
+    },
+    {
+      "ten": "Nhân hai số âm",
+      "y": [
+        "Nhân **phần số tự nhiên** của hai số với nhau.",
+        "(−m) · (−n) = m · n   (m, n ∈ ℕ*)",
+        "Tích hai số cùng dấu luôn là **số dương**."
+      ],
+      "vi_du": [
+        "(−10) · (−15) = 10 · 15 = 150",
+        "(−3) · 7 = −21  →  (−3) · (−7) = 21"
+      ],
+      "luu_y": [
+        "Đừng lẫn với phép cộng: **tổng** hai số âm là số âm, còn **tích** hai số âm là **số dương**."
+      ]
+    },
+    {
+      "ten": "Nhân với 0",
+      "y": [
+        "a · 0 = 0 · a = **0**"
+      ],
+      "vi_du": [
+        "(−2 026) · 0 = 0",
+        "(−5) · (−3) · 0 · (−7) = 0"
+      ],
+      "luu_y": [
+        "Có thừa số 0 thì tích bằng 0, **không cần xét dấu**."
+      ]
+    },
+    {
+      "ten": "Tính chất của phép nhân",
+      "y": [
+        "**Giao hoán:** a · b = b · a",
+        "**Kết hợp:** a · (b · c) = (a · b) · c",
+        "**Phân phối:** a · (b + c) = a · b + a · c;  a · (b − c) = a · b − a · c"
+      ],
+      "vi_du": [
+        "(−25) · (−17) · 4 = [(−25) · 4] · (−17) = (−100) · (−17) = 1 700",
+        "(−2) · (150 + 14) = (−300) + (−28) = −328"
+      ]
+    },
+    {
+      "ten": "Hệ quả hay dùng",
+      "y": [
+        "Đổi dấu **một** thừa số thì tích **đổi dấu**.",
+        "Số thừa số âm **chẵn** → tích dương; **lẻ** → tích âm (vd: 3 thừa số âm → âm).",
+        "(−1) · a = −a",
+        "Nhóm thành 10, 100, 1 000 để **tính nhẩm**: 4 · 25 = 100; 8 · 125 = 1 000."
+      ],
+      "vi_du": [
+        "(−2) · (−3) · (−5) = −30",
+        "(−6) · 13 + (−6) · (−3) = (−6) · 10 = −60"
+      ]
+    }
+  ],
+  "ghi_nho": "Nhân phần số tự nhiên rồi xét dấu: **cùng dấu → dương**, **khác dấu → âm**, có thừa số 0 → **bằng 0**. Phép nhân số nguyên có **giao hoán, kết hợp, phân phối** như số tự nhiên."
+}

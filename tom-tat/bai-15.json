@@ -1,0 +1,88 @@
+{
+  "tieu_de": "Bài 15. QUY TẮC DẤU NGOẶC",
+  "phu_de": "Toán 6 – Kết nối tri thức với cuộc sống · Chương III. Số nguyên · SGK trang 67–68",
+  "trung_tam": "QUY TẮC DẤU NGOẶC",
+  "nhanh": [
+    {
+      "ten": "Bỏ ngoặc trường hợp đơn giản",
+      "y": [
+        "Số âm (dương) trong dãy tính thường viết trong ngoặc. Nhờ quy tắc cộng, trừ số nguyên, ta viết lại **không có ngoặc**.",
+        "+(+a) = +a     +(−a) = −a",
+        "−(+a) = −a     −(−a) = +a",
+        "Phép trừ chuyển được về phép cộng nên dãy cộng, trừ cũng gọi là một **tổng**."
+      ],
+      "vi_du": [
+        "2 + (−9) = 2 − 9",
+        "3 − (+7) + (−4) − (−8) = 3 − 7 − 4 + 8"
+      ]
+    },
+    {
+      "ten": "Trước ngoặc là dấu “+”",
+      "y": [
+        "Bỏ ngoặc: **giữ nguyên dấu** của các số hạng trong ngoặc."
+      ],
+      "vi_du": [
+        "4 + (12 − 15) = 4 + 12 − 15 = 1"
+      ],
+      "luu_y": [
+        "Số hạng đầu trong ngoặc không ghi dấu là dấu **“+”**."
+      ]
+    },
+    {
+      "ten": "Trước ngoặc là dấu “−”",
+      "y": [
+        "Bỏ ngoặc: **đổi dấu tất cả** các số hạng trong ngoặc: “+” thành “−”, “−” thành “+”."
+      ],
+      "vi_du": [
+        "4 − (12 − 15) = 4 − 12 + 15 = 7",
+        "794 + [136 − (136 + 794)] = 794 + [136 − 136 − 794] = 0"
+      ],
+      "luu_y": [
+        "Đổi dấu **mọi** số hạng, không chỉ số đầu: 50 − (20 − 5) = 50 − 20 **+ 5**.",
+        "Ngoặc lồng nhau: bỏ ngoặc tròn () trước, rồi đến ngoặc vuông []."
+      ]
+    },
+    {
+      "ten": "Đổi chỗ các số hạng",
+      "y": [
+        "Đổi chỗ tuỳ ý các số hạng **kèm theo dấu** của chúng.",
+        "a − b − c = −b + a − c = −c − b + a"
+      ],
+      "vi_du": [
+        "50 − 90 − 30 = −90 + 50 − 30 = −70",
+        "47 − 95 + 53 = 47 + 53 − 95 = 5"
+      ],
+      "luu_y": [
+        "50 − 90 ≠ 90 − 50. Dấu **“−”** đi theo số 90."
+      ]
+    },
+    {
+      "ten": "Đặt ngoặc = ngược của bỏ ngoặc",
+      "y": [
+        "Đặt ngoặc là làm **ngược lại** việc bỏ ngoặc, nên dùng cùng quy tắc dấu:",
+        "Đặt ngoặc **sau dấu “+”** → **giữ nguyên dấu**: a + b − c = a + (b − c)",
+        "Đặt ngoặc **sau dấu “−”** → **đổi dấu tất cả**: a − b − c = a − (b + c)"
+      ],
+      "vi_du": [
+        "Sau “+”: 12 + 28 − 8 = 12 + (28 − 8) = 32",
+        "Sau “−”: 100 − 17 − 23 = 100 − (17 + 23) = 60"
+      ],
+      "luu_y": [
+        "50 − 90 − 30 = 50 − (90 − 30) là **sai**: quên đổi dấu số 30."
+      ]
+    },
+    {
+      "ten": "Hệ quả hay dùng",
+      "y": [
+        "−(a − b) = b − a",
+        "a − (a + b) = −b",
+        "Gom các số đối nhau: a + (−a) = 0",
+        "Gom thành số tròn chục, tròn trăm để **tính nhẩm, tính hợp lí**."
+      ],
+      "vi_du": [
+        "283 − 286 − 83 + 86 = (283 − 83) − (286 − 86) = 0"
+      ]
+    }
+  ],
+  "ghi_nho": "Bỏ ngoặc hay đặt ngoặc: dấu **“+”** đứng trước → **giữ nguyên dấu**; dấu **“−”** đứng trước → **đổi dấu tất cả**. Đổi chỗ số hạng → **mang dấu theo**."
+}
